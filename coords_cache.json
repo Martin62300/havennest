@@ -5791,10 +5791,6 @@
         49.2367132,
         -123.0378611
     ],
-    "13238 105 Avenue, Surrey, BC, Canada": [
-        49.1929263,
-        -122.7875488
-    ],
     "E 54th Ave Vancouver, BC, Canada": [
         49.2199318,
         -123.0408408
@@ -24247,10 +24243,6 @@
         49.186021,
         -123.1156208
     ],
-    "7769 Park Cres, Burnaby, BC, Canada": [
-        49.2095788,
-        -122.9483498
-    ],
     "918 Cooperage Way, Vancouver, BC, Canada": [
         49.2740645,
         -123.1128995
@@ -29067,10 +29059,6 @@
         49.2694497,
         -123.1055622
     ],
-    "3817 Princess Avenue, Vancouver, BC, Canada": [
-        49.2779819,
-        -123.0916359
-    ],
     "3538 West 23rd Avenue, Vancouver, BC, Canada": [
         49.2517462,
         -123.1830418
@@ -29235,10 +29223,6 @@
         49.0897896,
         -123.0702761
     ],
-    "8885 Lawrence Way, West Vancouver, BC, Canada": [
-        49.4015126,
-        -123.2461533
-    ],
     "kitchen, Langley, BC, Canada": [
         49.1039387,
         -122.653589
@@ -29291,14 +29275,6 @@
         49.2522727,
         -123.0680447
     ],
-    "13685 102 Avenue, Surrey, BC, Canada": [
-        49.18835,
-        -122.8438659
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.2641225,
-        -123.0905153
-    ],
     "Jessie Wowk Elementary School, Richmond, BC, Canada": [
         49.1433273,
         -123.1641417
@@ -29334,10 +29310,6 @@
     "Birch St  8th Ave, Vancouver, BC, Canada": [
         49.2617701,
         -123.133793
-    ],
-    "West Port Moody, Port Moody, BC, Canada": [
-        49.312717,
-        -122.8261137
     ],
     "225 St, Maple Ridge, Maple Ridge, BC, Canada": [
         49.2117983,
@@ -29430,5 +29402,153 @@
     "Camosun Park, Vancouver, BC, Canada": [
         49.2573671,
         -123.2014035
+    ],
+    "13685 102 Avenue, Surrey, BC, Canada": [
+        49.18835,
+        -122.8438659
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.2641225,
+        -123.0905153
+    ],
+    "3817 Princess Avenue, Vancouver, BC, Canada": [
+        49.2779819,
+        -123.0916359
+    ],
+    "Park Rd, Vancouver, Vancouver, BC, Canada": [
+        49.1648013,
+        -123.1393532
+    ],
+    "TELUS Science World, Vancouver, BC, Canada": [
+        49.2734536,
+        -123.1036739
+    ],
+    "1850 SASAMAT St, Vancouver, BC, Canada": [
+        49.2673299,
+        -123.208987
+    ],
+    "king george blvd, Surrey, BC, Canada": [
+        49.0578384,
+        -122.808869
+    ],
+    "32a Avenue, Surrey, Surrey, BC, Canada": [
+        49.0610012,
+        -122.8137255
+    ],
+    "West Port Moody, Port Moody, BC, Canada": [
+        49.312717,
+        -122.8261137
+    ],
+    "535 East 46th Avenue, Vancouver, BC, Canada": [
+        49.2285833,
+        -123.0933938
+    ],
+    "RICHMOND CENTRE, Richmond, Richmond, BC, Canada": [
+        49.1672258,
+        -123.1384721
+    ],
+    "West 63 Rd, Vancouver, Vancouver, BC, Canada": [
+        49.3619893,
+        -123.3965126
+    ],
+    "Waterloo, Vancouver, Vancouver, BC, Canada": [
+        49.2611239,
+        -123.1799729
+    ],
+    "E 27th Ave, Vancouver, Vancouver, BC, Canada": [
+        49.2464476,
+        -123.0780699
+    ],
+    "Culloden St, Vancouver, BC, Canada": [
+        49.2228715,
+        -123.0787683
+    ],
+    "East 43 Rd, Vancouver, Vancouver, BC, Canada": [
+        49.3642222,
+        -123.38635
+    ],
+    "8885 Lawrence Way, West Vancouver, BC, Canada": [
+        49.4015126,
+        -123.2461533
+    ],
+    "Moody St  St Johns St, Port Moody, BC, Canada": [
+        49.2763558,
+        -122.8343095
+    ],
+    "121 St  96 Avenue, BC, Canada": [
+        56.2425993,
+        -120.8512805
+    ],
+    "Surrey  Fleetwood, Surrey, BC, Canada": [
+        49.1541474,
+        -122.7871118
+    ],
+    "2100, Surrey, BC, Canada": [
+        49.1913033,
+        -122.849143
+    ],
+    "Hwy 184 St  1 Ave, White Rock, BC, Canada": [
+        49.0235357,
+        -122.797924
+    ],
+    "3226 Napier St, Burnaby, BC, Canada": [
+        49.2747541,
+        -123.0118202
+    ],
+    "125 east 14th St, North Vancouver, BC, Canada": [
+        49.3210177,
+        -123.0719332
+    ],
+    "Robson St  Cambie St, Vancouver, BC, Canada": [
+        49.2780406,
+        -123.1153996
+    ],
+    "850 Greenwood Rd, West Vancouver, BC, Canada": [
+        49.3575191,
+        -123.1325721
+    ],
+    "Andover Cres, West Vancouver, West Vancouver, BC, Canada": [
+        49.3566076,
+        -123.1361404
+    ],
+    "Central Blvd, Burnaby, Burnaby, BC, Canada": [
+        49.2245265,
+        -123.0005556
+    ],
+    "3650 W 34th Ave, Vancouver, BC, Canada": [
+        49.2412306,
+        -123.1861882
+    ],
+    "Chalo FreshCo, Surrey, BC, Canada": [
+        49.1327841,
+        -122.8402094
+    ],
+    "St Avenue  Cambie St St, Vancouver, BC, Canada": [
+        49.2589878,
+        -123.1148764
+    ],
+    "7769 Park Cres, Burnaby, BC, Canada": [
+        49.2096092,
+        -122.9483561
+    ],
+    "Oak 1268 W Broadway, Vancouver, Vancouver, BC, Canada": [
+        49.2632359,
+        -123.1075687
+    ],
+    "3300, Burnaby, BC, Canada": [
+        49.2433804,
+        -122.972545
+    ],
+    "13238 105 Avenue, Surrey, BC, Canada": [
+        49.1929263,
+        -122.7875488
+    ],
+    "84 Avenue, Langley, Langley, BC, Canada": [
+        49.1556097,
+        -122.6764886
+    ],
+    "clean, Burnaby, Burnaby, BC, Canada": [
+        49.2186994,
+        -122.9605772
     ]
 }
