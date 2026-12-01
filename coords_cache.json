@@ -18415,10 +18415,6 @@
         49.2292593,
         -123.1568197
     ],
-    "2311 Beta Avenue, Burnaby, BC, Canada": [
-        49.2694741,
-        -122.996423
-    ],
     "Hwy  Hwy, Burnaby, BC, Canada": [
         49.2656565,
         -123.0150178
@@ -21890,10 +21886,6 @@
     "4BD, Surrey, BC, Canada": [
         49.1913033,
         -122.849143
-    ],
-    "2BR  Den, Vancouver, BC, Canada": [
-        49.3537143,
-        -123.2276147
     ],
     "Knight  East 55, BC, Canada": [
         49.1770295,
@@ -29403,18 +29395,6 @@
         49.2573671,
         -123.2014035
     ],
-    "13685 102 Avenue, Surrey, BC, Canada": [
-        49.18835,
-        -122.8438659
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.2641225,
-        -123.0905153
-    ],
-    "3817 Princess Avenue, Vancouver, BC, Canada": [
-        49.2779819,
-        -123.0916359
-    ],
     "Park Rd, Vancouver, Vancouver, BC, Canada": [
         49.1648013,
         -123.1393532
@@ -29434,10 +29414,6 @@
     "32a Avenue, Surrey, Surrey, BC, Canada": [
         49.0610012,
         -122.8137255
-    ],
-    "West Port Moody, Port Moody, BC, Canada": [
-        49.312717,
-        -122.8261137
     ],
     "535 East 46th Avenue, Vancouver, BC, Canada": [
         49.2285833,
@@ -29550,5 +29526,133 @@
     "clean, Burnaby, Burnaby, BC, Canada": [
         49.2186994,
         -122.9605772
+    ],
+    "13685 102 Avenue, Surrey, BC, Canada": [
+        49.18835,
+        -122.8438659
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.2641225,
+        -123.0905153
+    ],
+    "3817 Princess Avenue, Vancouver, BC, Canada": [
+        49.2779819,
+        -123.0916359
+    ],
+    "895, Vancouver, BC, Canada": [
+        49.2608724,
+        -123.113952
+    ],
+    "575 Delestre Avenue, Coquitlam, BC, Canada": [
+        49.242443,
+        -122.8887863
+    ],
+    "381 East 57th Avenue, Vancouver, BC, Canada": [
+        49.2186394,
+        -123.098225
+    ],
+    "Hwy 15  61 Ave, Langley, BC, Canada": [
+        49.1039289,
+        -122.657047
+    ],
+    "9153 Saturna Dr, Burnaby, BC, Canada": [
+        49.2600885,
+        -122.9056572
+    ],
+    "2BR  Den, Vancouver, BC, Canada": [
+        49.3537143,
+        -123.2276147
+    ],
+    "Community, BC, Canada": [
+        49.245611,
+        -122.9731414
+    ],
+    "Hwy 99  71 Ave, Richmond, BC, Canada": [
+        49.163168,
+        -123.137414
+    ],
+    "number, Vancouver, BC, Canada": [
+        49.1851181,
+        -123.1358922
+    ],
+    "150, New Westminster, BC, Canada": [
+        49.2067726,
+        -122.9108818
+    ],
+    "2311 Beta Avenue, Burnaby, BC, Canada": [
+        49.2730283,
+        -122.9959332
+    ],
+    "transit, Burnaby, BC, Canada": [
+        49.2725758,
+        -123.0207491
+    ],
+    "Tsawwassen Springs Golf Course, Delta, BC, Canada": [
+        49.0294046,
+        -123.0841151
+    ],
+    "8591 Westminster Hwy, Richmond, BC, Canada": [
+        49.1707848,
+        -123.1283585
+    ],
+    "friendly 3, BC, Canada": [
+        49.5929695,
+        -119.6702384
+    ],
+    "West Port Moody, Port Moody, BC, Canada": [
+        49.312717,
+        -122.8261137
+    ],
+    "fraser St, Vancouver, BC, Canada": [
+        49.2307924,
+        -123.0906131
+    ],
+    "12th avenue, Vancouver, Vancouver, BC, Canada": [
+        49.2614228,
+        -123.1705854
+    ],
+    "Private in, BC, Canada": [
+        50.7981912,
+        -120.450622
+    ],
+    "5938 Olive Avenue, Burnaby, BC, Canada": [
+        49.2307413,
+        -123.0109804
+    ],
+    "5829 Keith St, Burnaby, BC, Canada": [
+        49.2078478,
+        -122.9784804
+    ],
+    "floor  south, BC, Canada": [
+        49.0462756,
+        -122.7919291
+    ],
+    "King Edward Ave  Oak St, Vancouver, BC, Canada": [
+        49.2496841,
+        -123.1273565
+    ],
+    "Homer St, Vancouver, Vancouver, BC, Canada": [
+        49.2811475,
+        -123.1143514
+    ],
+    "eastlawn Dr, Burnaby, BC, Canada": [
+        49.2737665,
+        -122.9907668
+    ],
+    "parklawn Dr, Burnaby, Burnaby, BC, Canada": [
+        49.272652,
+        -122.989399
+    ],
+    "1br, West Vancouver, BC, Canada": [
+        49.3311208,
+        -123.159479
+    ],
+    "425 Carnarvon St, New Westminster, BC, Canada": [
+        49.2051439,
+        -122.9075118
+    ],
+    "Modern, Surrey, BC, Canada": [
+        49.1024321,
+        -122.6917067
     ]
 }
