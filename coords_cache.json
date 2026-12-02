@@ -12875,10 +12875,6 @@
         49.2202007,
         -123.0482355
     ],
-    "15733 85 Avenue, Surrey, BC, Canada": [
-        49.1597294,
-        -122.7878886
-    ],
     "8091 Williams Rd, Richmond, BC, Canada": [
         49.1410196,
         -123.164935
@@ -22779,10 +22775,6 @@
         49.1762596,
         -123.1326357
     ],
-    "6611 Minoru Blvd, Richmond, BC, Canada": [
-        49.166185,
-        -123.142657
-    ],
     "8650 cullen Cres, Richmond, BC, Canada": [
         49.1499361,
         -123.1455439
@@ -29527,14 +29519,6 @@
         49.2186994,
         -122.9605772
     ],
-    "13685 102 Avenue, Surrey, BC, Canada": [
-        49.18835,
-        -122.8438659
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.2641225,
-        -123.0905153
-    ],
     "3817 Princess Avenue, Vancouver, BC, Canada": [
         49.2779819,
         -123.0916359
@@ -29599,10 +29583,6 @@
         49.5929695,
         -119.6702384
     ],
-    "West Port Moody, Port Moody, BC, Canada": [
-        49.312717,
-        -122.8261137
-    ],
     "fraser St, Vancouver, BC, Canada": [
         49.2307924,
         -123.0906131
@@ -29654,5 +29634,97 @@
     "Modern, Surrey, BC, Canada": [
         49.1024321,
         -122.6917067
+    ],
+    "13685 102 Avenue, Surrey, BC, Canada": [
+        49.18835,
+        -122.8438659
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.2641225,
+        -123.0905153
+    ],
+    "Cornwall Dr, Richmond, BC, Canada": [
+        49.1716112,
+        -123.182489
+    ],
+    "500, Richmond, BC, Canada": [
+        48.4167884,
+        -123.3313584
+    ],
+    "15733 85 Avenue, Surrey, BC, Canada": [
+        49.1597294,
+        -122.7878886
+    ],
+    "Beautiful 2, BC, Canada": [
+        50.1160562,
+        -119.9826667
+    ],
+    "West Port Moody, Port Moody, BC, Canada": [
+        49.312717,
+        -122.8261137
+    ],
+    "290, Vancouver, BC, Canada": [
+        49.2608724,
+        -123.113952
+    ],
+    "First, Richmond, BC, Canada": [
+        49.1563425,
+        -123.1230236
+    ],
+    "Harris Rd, Maple Ridge, BC, Canada": [
+        49.2031278,
+        -122.5595786
+    ],
+    "ford St, Maple Ridge, Maple Ridge, BC, Canada": [
+        49.2803836,
+        -122.4928572
+    ],
+    "amenities, Vancouver, Vancouver, BC, Canada": [
+        49.2570132,
+        -122.8913605
+    ],
+    "6611 Minoru Blvd, Richmond, BC, Canada": [
+        49.166185,
+        -123.142657
+    ],
+    "2B  1B, Coquitlam, BC, Canada": [
+        49.2842958,
+        -122.793281
+    ],
+    "large one, BC, Canada": [
+        49.8713715,
+        -119.357031
+    ],
+    "central Avenue, Surrey, Surrey, BC, Canada": [
+        49.1896771,
+        -122.8405014
+    ],
+    "300, Vancouver, BC, Canada": [
+        49.2608724,
+        -123.113952
+    ],
+    "12  Granville, Vancouver, BC, Canada": [
+        49.2787743,
+        -123.1237715
+    ],
+    "Storage  1, BC, Canada": [
+        49.7155463,
+        -124.9112
+    ],
+    "Crown St, Vancouver, BC, Canada": [
+        49.2288854,
+        -123.1960128
+    ],
+    "W 31st Ave, Vancouver, Vancouver, BC, Canada": [
+        49.2442047,
+        -123.1686703
+    ],
+    "W.59th Ave  Oak St, Vancouver, BC, Canada": [
+        49.216863,
+        -123.1295879
+    ],
+    "4001 West 13th Avenue, Vancouver, BC, Canada": [
+        49.2609748,
+        -123.2006686
     ]
 }
