@@ -20003,10 +20003,6 @@
         49.3413069,
         -123.1861883
     ],
-    "6833 Pearson Way, Richmond, BC, Canada": [
-        49.1754983,
-        -123.1470782
-    ],
     "E41  Victoria Dr, Vancouver, BC, Canada": [
         49.2776521,
         -123.0656841
@@ -29519,10 +29515,6 @@
         49.2186994,
         -122.9605772
     ],
-    "3817 Princess Avenue, Vancouver, BC, Canada": [
-        49.2779819,
-        -123.0916359
-    ],
     "895, Vancouver, BC, Canada": [
         49.2608724,
         -123.113952
@@ -29635,14 +29627,6 @@
         49.1024321,
         -122.6917067
     ],
-    "13685 102 Avenue, Surrey, BC, Canada": [
-        49.18835,
-        -122.8438659
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.2641225,
-        -123.0905153
-    ],
     "Cornwall Dr, Richmond, BC, Canada": [
         49.1716112,
         -123.182489
@@ -29726,5 +29710,97 @@
     "4001 West 13th Avenue, Vancouver, BC, Canada": [
         49.2609748,
         -123.2006686
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.2641225,
+        -123.0905153
+    ],
+    "3817 Princess Avenue, Vancouver, BC, Canada": [
+        49.2779819,
+        -123.0916359
+    ],
+    "Laurier Avenue, Vancouver, BC, Canada": [
+        49.2507898,
+        -123.135844
+    ],
+    "Fraser St  SE Marine Dr, Vancouver, BC, Canada": [
+        49.2109,
+        -123.0905643
+    ],
+    "backyard, Vancouver, Vancouver, BC, Canada": [
+        49.3048095,
+        -122.8583588
+    ],
+    "dining, White Rock, White Rock, BC, Canada": [
+        49.0292406,
+        -122.8000061
+    ],
+    "2002 St GEORGE St, Port Moody, BC, Canada": [
+        49.2757671,
+        -122.8686587
+    ],
+    "350, North Vancouver, BC, Canada": [
+        49.3206294,
+        -123.0737925
+    ],
+    "living room., Vancouver, Vancouver, BC, Canada": [
+        49.2548986,
+        -123.0199897
+    ],
+    "E 32nd Ave, Vancouver, BC, Canada": [
+        49.241569,
+        -123.0682378
+    ],
+    "JAMES St, Burnaby, Burnaby, BC, Canada": [
+        49.2305353,
+        -123.0105287
+    ],
+    "W. 54th Avenue, Vancouver, BC, Canada": [
+        49.2216694,
+        -123.1213178
+    ],
+    "153 St, Surrey, Surrey, BC, Canada": [
+        49.1716948,
+        -122.7986632
+    ],
+    "898, Vancouver, BC, Canada": [
+        49.2608724,
+        -123.113952
+    ],
+    "2BR, Surrey, BC, Canada": [
+        49.1913033,
+        -122.849143
+    ],
+    "yard, Burnaby, BC, Canada": [
+        49.2606888,
+        -122.996234
+    ],
+    "933 Seymour St, Vancouver, BC, Canada": [
+        49.2792071,
+        -123.1217415
+    ],
+    "188 Keefer Pl, Vancouver, BC, Canada": [
+        49.279534,
+        -123.1088771
+    ],
+    "138 A St, Surrey, BC, Canada": [
+        49.2108405,
+        -122.8382256
+    ],
+    "104 A Avenue, Surrey, Surrey, BC, Canada": [
+        49.1854274,
+        -122.7259408
+    ],
+    "Skytrain, Coquitlam, BC, Canada": [
+        49.2382182,
+        -122.8903052
+    ],
+    "more, Coquitlam, Coquitlam, BC, Canada": [
+        49.3248977,
+        -122.8219462
+    ],
+    "6833 Pearson Way, Richmond, BC, Canada": [
+        49.1754983,
+        -123.1470782
     ]
 }
