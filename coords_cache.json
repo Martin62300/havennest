@@ -26231,10 +26231,6 @@
         49.2393214,
         -122.8508239
     ],
-    "2186 Gilmore Avenue, Burnaby, BC, Canada": [
-        49.2652569,
-        -123.0137948
-    ],
     "59th Ave west  Cambie St St, Vancouver, BC, Canada": [
         49.2164929,
         -123.1171155
@@ -29503,10 +29499,6 @@
         49.2433804,
         -122.972545
     ],
-    "13238 105 Avenue, Surrey, BC, Canada": [
-        49.1929263,
-        -122.7875488
-    ],
     "84 Avenue, Langley, Langley, BC, Canada": [
         49.1556097,
         -122.6764886
@@ -29643,10 +29635,6 @@
         50.1160562,
         -119.9826667
     ],
-    "West Port Moody, Port Moody, BC, Canada": [
-        49.312717,
-        -122.8261137
-    ],
     "290, Vancouver, BC, Canada": [
         49.2608724,
         -123.113952
@@ -29710,10 +29698,6 @@
     "4001 West 13th Avenue, Vancouver, BC, Canada": [
         49.2609748,
         -123.2006686
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.2641225,
-        -123.0905153
     ],
     "3817 Princess Avenue, Vancouver, BC, Canada": [
         49.2779819,
@@ -29802,5 +29786,169 @@
     "6833 Pearson Way, Richmond, BC, Canada": [
         49.1754983,
         -123.1470782
+    ],
+    "13685 102 Avenue, Surrey, BC, Canada": [
+        49.18835,
+        -122.8438659
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.2641225,
+        -123.0905153
+    ],
+    "Morgan Avenue, Port Coquitlam, BC, Canada": [
+        49.2491938,
+        -122.7671711
+    ],
+    "Pitt River Rd, Port Coquitlam, Port Coquitlam, BC, Canada": [
+        49.2524263,
+        -122.7931285
+    ],
+    "St  backyard, BC, Canada": [
+        50.7094951,
+        -120.4262305
+    ],
+    "lounge, Burnaby, BC, Canada": [
+        49.2548986,
+        -123.0199897
+    ],
+    "2186 Gilmore Avenue, Burnaby, BC, Canada": [
+        49.2652569,
+        -123.0137948
+    ],
+    "King Edward, Vancouver, Vancouver, BC, Canada": [
+        49.2491653,
+        -123.1158638
+    ],
+    "Silver Avenue, Burnaby, Burnaby, BC, Canada": [
+        49.2253511,
+        -123.0058974
+    ],
+    "24 Avenue, White Rock, White Rock, BC, Canada": [
+        49.0256311,
+        -122.7812413
+    ],
+    "Canada Line, Vancouver, BC, Canada": [
+        49.2055986,
+        -123.1184171
+    ],
+    "Richelieu Avenue, Vancouver, Vancouver, BC, Canada": [
+        49.2560349,
+        -123.1289753
+    ],
+    "1495 burnaby, Burnaby, BC, Canada": [
+        49.2831364,
+        -123.0146127
+    ],
+    "97 St  182 Avenue, BC, Canada": [
+        56.242453,
+        -120.8446841
+    ],
+    "1B, Vancouver, North Vancouver, North Vancouver, BC, Canada": [
+        49.3176939,
+        -123.0933841
+    ],
+    "3585 Harper Rd, Coquitlam, BC, Canada": [
+        49.3007064,
+        -122.7371786
+    ],
+    "3255 GARRY St, Richmond, BC, Canada": [
+        49.1293091,
+        -123.1865325
+    ],
+    "Tower Rd, Burnaby, BC, Canada": [
+        49.2750253,
+        -122.908432
+    ],
+    "Vancouver 245 Bewicke Avenue, North Vancouver, BC, Canada": [
+        49.3192536,
+        -123.0918788
+    ],
+    "Beach Avenue, Vancouver, Vancouver, BC, Canada": [
+        49.2828476,
+        -123.1414168
+    ],
+    "130, Port Coquitlam, BC, Canada": [
+        49.2621643,
+        -122.780542
+    ],
+    "east  west, Langley, BC, Canada": [
+        49.2315103,
+        -122.906135
+    ],
+    "St  82 Avenue, Surrey, BC, Canada": [
+        49.1523681,
+        -122.8254003
+    ],
+    "osler, Vancouver, Vancouver, BC, Canada": [
+        49.2091685,
+        -123.1312223
+    ],
+    "Broadway  Commercial Station, Vancouver, BC, Canada": [
+        49.2618519,
+        -123.0691167
+    ],
+    "fridge, Vancouver, BC, Canada": [
+        49.2659394,
+        -123.206851
+    ],
+    "13238 105 Avenue, Surrey, BC, Canada": [
+        49.1929263,
+        -122.7875488
+    ],
+    "Central avenue, Surrey, BC, Canada": [
+        49.1896771,
+        -122.8405014
+    ],
+    "8655 Laurel St, BC, Canada": [
+        49.2074952,
+        -123.1266801
+    ],
+    "Mountain view 1, Vancouver, Vancouver, BC, Canada": [
+        49.2714202,
+        -122.8755812
+    ],
+    "Kitchener St, Burnaby, BC, Canada": [
+        49.2716014,
+        -122.9701381
+    ],
+    "range, Langley, BC, Canada": [
+        49.1827718,
+        -122.6635662
+    ],
+    "oven, Langley, Langley, BC, Canada": [
+        49.1153253,
+        -122.6750713
+    ],
+    "Coal Harbour, Vancouver, BC, Canada": [
+        49.2894409,
+        -123.1249202
+    ],
+    "Creelman Avenue, Vancouver, Vancouver, BC, Canada": [
+        49.2744984,
+        -123.1501602
+    ],
+    "DAWSON St, Vancouver V5S 2W2, BC, Canada": [
+        49.2224873,
+        -123.0489078
+    ],
+    "10626 CITY PARKWAY, Surrey, BC, Canada": [
+        49.2005825,
+        -122.8496393
+    ],
+    "Mountain, Port Moody, BC, Canada": [
+        49.3035994,
+        -122.914945
+    ],
+    "Mountain, Surrey, BC, Canada": [
+        49.0566195,
+        -122.7829912
+    ],
+    "Bath, West Vancouver, BC, Canada": [
+        49.2860226,
+        -123.1428002
+    ],
+    "West Port Moody, Port Moody, BC, Canada": [
+        49.312717,
+        -122.8261137
     ]
 }
