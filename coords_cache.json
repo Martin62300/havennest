@@ -29067,10 +29067,6 @@
         49.2621401,
         -122.8012179
     ],
-    "2108 West 16th Avenue, Vancouver, BC, Canada": [
-        49.2576632,
-        -123.173098
-    ],
     "193 b St  65 Ave, Langley, BC, Canada": [
         49.1039289,
         -122.657047
@@ -29659,10 +29655,6 @@
         49.166185,
         -123.142657
     ],
-    "2B  1B, Coquitlam, BC, Canada": [
-        49.2842958,
-        -122.793281
-    ],
     "large one, BC, Canada": [
         49.8713715,
         -119.357031
@@ -29698,10 +29690,6 @@
     "4001 West 13th Avenue, Vancouver, BC, Canada": [
         49.2609748,
         -123.2006686
-    ],
-    "3817 Princess Avenue, Vancouver, BC, Canada": [
-        49.2779819,
-        -123.0916359
     ],
     "Laurier Avenue, Vancouver, BC, Canada": [
         49.2507898,
@@ -29786,14 +29774,6 @@
     "6833 Pearson Way, Richmond, BC, Canada": [
         49.1754983,
         -123.1470782
-    ],
-    "13685 102 Avenue, Surrey, BC, Canada": [
-        49.18835,
-        -122.8438659
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.2641225,
-        -123.0905153
     ],
     "Morgan Avenue, Port Coquitlam, BC, Canada": [
         49.2491938,
@@ -29950,5 +29930,121 @@
     "West Port Moody, Port Moody, BC, Canada": [
         49.312717,
         -122.8261137
+    ],
+    "13685 102 Avenue, Surrey, BC, Canada": [
+        49.18835,
+        -122.8438659
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.2641225,
+        -123.0905153
+    ],
+    "3817 Princess Avenue, Vancouver, BC, Canada": [
+        49.2779819,
+        -123.0916359
+    ],
+    "QUIET, Vancouver, BC, Canada": [
+        49.218178,
+        -122.9572718
+    ],
+    "PET, Vancouver, Vancouver, BC, Canada": [
+        49.2745757,
+        -123.1292007
+    ],
+    "2B  1B, Coquitlam, BC, Canada": [
+        49.2842958,
+        -122.793281
+    ],
+    "650, Surrey, BC, Canada": [
+        49.1913033,
+        -122.849143
+    ],
+    "1728 Gilmore Avenue, Burnaby, BC, Canada": [
+        49.2689381,
+        -123.0137808
+    ],
+    "2BR, New Westminster, BC, Canada": [
+        49.2067726,
+        -122.9108818
+    ],
+    "Thurlow, Vancouver, Vancouver, BC, Canada": [
+        49.2796884,
+        -123.1322775
+    ],
+    "beautiful West, Vancouver, Vancouver, BC, Canada": [
+        49.2642285,
+        -123.1690347
+    ],
+    "hydro, Vancouver, Vancouver, BC, Canada": [
+        49.2815519,
+        -123.1126264
+    ],
+    "2108 West 16th Avenue, Vancouver, BC, Canada": [
+        49.2572384,
+        -123.1501198
+    ],
+    "Wolf Way, Delta, Delta, BC, Canada": [
+        49.0363645,
+        -123.0884732
+    ],
+    "38th Avenue, Vancouver, Vancouver, BC, Canada": [
+        49.2363041,
+        -123.0998268
+    ],
+    "backyard, Vancouver, BC, Canada": [
+        49.3048095,
+        -122.8583588
+    ],
+    "free St, Vancouver, Vancouver, BC, Canada": [
+        49.2547493,
+        -123.0710983
+    ],
+    "Lonsdale, Vancouver, North Vancouver, North Vancouver, BC, Canada": [
+        49.3103696,
+        -123.0819657
+    ],
+    "612 ELMWOOD St, Coquitlam, BC, Canada": [
+        49.2644764,
+        -122.888031
+    ],
+    "9376 SULLIVAN St, Burnaby, BC, Canada": [
+        49.2552565,
+        -122.8982532
+    ],
+    "1919 WYLIE St, Vancouver, BC, Canada": [
+        49.2680262,
+        -123.1139061
+    ],
+    "2164 Wall St, Vancouver, BC, Canada": [
+        49.2877763,
+        -123.0601102
+    ],
+    "508 29TH Avenue, Vancouver, BC, Canada": [
+        49.2448103,
+        -123.1164996
+    ],
+    "618 CARNARVON St, New Westminster, BC, Canada": [
+        49.2035612,
+        -122.9091637
+    ],
+    "3260 E. 5TH Avenue, Vancouver, BC, Canada": [
+        49.2653699,
+        -123.0350447
+    ],
+    "232 SIXTH St, New Westminster, BC, Canada": [
+        49.2080668,
+        -122.9144925
+    ],
+    "3358 BALLARD Avenue, Coquitlam, BC, Canada": [
+        49.2911395,
+        -122.7582463
+    ],
+    "60, Vancouver, BC, Canada": [
+        49.2608724,
+        -123.113952
+    ],
+    "9073 216A St, Langley, BC, Canada": [
+        49.0899006,
+        -122.623294
     ]
 }
