@@ -24767,10 +24767,6 @@
         49.1352453,
         -122.6635169
     ],
-    "6080 McKay Avenue, Burnaby, BC, Canada": [
-        49.2283281,
-        -123.0035373
-    ],
     "2918 Kalamalka Dr, Coquitlam, BC, Canada": [
         49.2601658,
         -122.8037276
@@ -29927,22 +29923,6 @@
         49.2860226,
         -123.1428002
     ],
-    "West Port Moody, Port Moody, BC, Canada": [
-        49.312717,
-        -122.8261137
-    ],
-    "13685 102 Avenue, Surrey, BC, Canada": [
-        49.18835,
-        -122.8438659
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.2641225,
-        -123.0905153
-    ],
-    "3817 Princess Avenue, Vancouver, BC, Canada": [
-        49.2779819,
-        -123.0916359
-    ],
     "QUIET, Vancouver, BC, Canada": [
         49.218178,
         -122.9572718
@@ -30046,5 +30026,125 @@
     "9073 216A St, Langley, BC, Canada": [
         49.0899006,
         -122.623294
+    ],
+    "13685 102 Avenue, Surrey, BC, Canada": [
+        49.18835,
+        -122.8438659
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.2641225,
+        -123.0905153
+    ],
+    "3817 Princess Avenue, Vancouver, BC, Canada": [
+        49.2779819,
+        -123.0916359
+    ],
+    "Emily Carr, Vancouver, BC, Canada": [
+        49.2675802,
+        -123.0921846
+    ],
+    "Hwy 99  45 Ave, Delta, BC, Canada": [
+        49.0846258,
+        -123.057938
+    ],
+    "Upper Lynn Elementary, North Vancouver, BC, Canada": [
+        49.3516688,
+        -123.0300898
+    ],
+    "122 St, New Westminster, New Westminster, BC, Canada": [
+        49.2107393,
+        -122.9039491
+    ],
+    "6080 McKay Avenue, Burnaby, BC, Canada": [
+        49.2107502,
+        -123.0086903
+    ],
+    "King Edward Area Vancouver, Vancouver, Vancouver, BC, Canada": [
+        49.2498333,
+        -123.2017966
+    ],
+    "Westminster Hwy  Number 5 Rd, Richmond, BC, Canada": [
+        49.1697763,
+        -123.0918552
+    ],
+    "2850, Port Moody, BC, Canada": [
+        49.2821981,
+        -122.8293554
+    ],
+    "St, Port Moody, Port Moody, BC, Canada": [
+        49.2763654,
+        -122.8364844
+    ],
+    "1383 Marinaside Cres, Vancouver, BC, Canada": [
+        49.2718832,
+        -123.1220486
+    ],
+    "Brentwood Blvd, Burnaby, Burnaby, BC, Canada": [
+        49.2687297,
+        -123.0022002
+    ],
+    "Bed  One, BC, Canada": [
+        50.1145812,
+        -125.236965
+    ],
+    "Den  One, Vancouver, BC, Canada": [
+        49.3537143,
+        -123.2276147
+    ],
+    "1990, Vancouver, BC, Canada": [
+        49.2608724,
+        -123.113952
+    ],
+    "Edmonds St, Burnaby, BC, Canada": [
+        49.2253778,
+        -122.9385779
+    ],
+    "Granville Island, Vancouver, BC, Canada": [
+        49.270713,
+        -123.1342858
+    ],
+    "Deer Lake, Burnaby, BC, Canada": [
+        49.2361679,
+        -122.9720137
+    ],
+    "Douglas, Burnaby, Burnaby, BC, Canada": [
+        49.2593006,
+        -122.9832395
+    ],
+    "3762 159A St, Surrey, BC, Canada": [
+        49.0701864,
+        -122.7797116
+    ],
+    "59B Ave  145 a St, Surrey, BC, Canada": [
+        49.1913033,
+        -122.849143
+    ],
+    "West Port Moody, Port Moody, BC, Canada": [
+        49.312717,
+        -122.8261137
+    ],
+    "Sutherland Secondary School, North Vancouver, BC, Canada": [
+        49.3256607,
+        -123.0526934
+    ],
+    "1151 Jefferson Avenue, West Vancouver, BC, Canada": [
+        49.3354152,
+        -123.1448859
+    ],
+    "flex, Burnaby, BC, Canada": [
+        49.2157914,
+        -122.967661
+    ],
+    "den, Burnaby, Burnaby, BC, Canada": [
+        49.2196857,
+        -122.9700212
+    ],
+    "9595 Erickson Dr, Burnaby, BC, Canada": [
+        49.2531413,
+        -122.8991385
+    ],
+    "Fraserhood  Riley Park, Vancouver, BC, Canada": [
+        49.2565594,
+        -123.0900761
     ]
 }
