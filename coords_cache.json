@@ -5395,10 +5395,6 @@
         49.1340928,
         -123.1283175
     ],
-    "4880 Lougheed Hwy, Burnaby, BC, Canada": [
-        49.2663239,
-        -122.9972181
-    ],
     "3461 East 49th Avenue, Vancouver, BC, Canada": [
         49.2240548,
         -123.0295391
@@ -13987,10 +13983,6 @@
         49.2167351,
         -123.0663911
     ],
-    "4890 Lougheed Hwy, Burnaby, BC, Canada": [
-        49.2648852,
-        -122.9807754
-    ],
     "15691 20 Avenue, Surrey, BC, Canada": [
         49.0385634,
         -122.7877093
@@ -20335,10 +20327,6 @@
         49.2639655,
         -123.2047517
     ],
-    "8800 Hazelbridge Way, Richmond, BC, Canada": [
-        49.1870288,
-        -123.1323183
-    ],
     "6631 Minoru Blvd, Richmond, BC, Canada": [
         49.1656967,
         -123.1421869
@@ -22887,10 +22875,6 @@
         49.3251568,
         -123.0918227
     ],
-    "7360 Elmbridge Way, Richmond, BC, Canada": [
-        49.1717706,
-        -123.1444784
-    ],
     "6971 Elmbridge Way, Richmond, BC, Canada": [
         49.1732286,
         -123.148129
@@ -24882,10 +24866,6 @@
     "4738 Rutland Rd, West Vancouver, BC, Canada": [
         49.3485052,
         -123.2483601
-    ],
-    "13350 Central Avenue, Surrey, BC, Canada": [
-        49.190149,
-        -122.852487
     ],
     "2BR, Maple Ridge, Maple Ridge, BC, Canada": [
         49.2211609,
@@ -29519,10 +29499,6 @@
         49.2600885,
         -122.9056572
     ],
-    "2BR  Den, Vancouver, BC, Canada": [
-        49.3537143,
-        -123.2276147
-    ],
     "Community, BC, Canada": [
         49.245611,
         -122.9731414
@@ -29931,10 +29907,6 @@
         49.2745757,
         -123.1292007
     ],
-    "2B  1B, Coquitlam, BC, Canada": [
-        49.2842958,
-        -122.793281
-    ],
     "650, Surrey, BC, Canada": [
         49.1913033,
         -122.849143
@@ -30026,18 +29998,6 @@
     "9073 216A St, Langley, BC, Canada": [
         49.0899006,
         -122.623294
-    ],
-    "13685 102 Avenue, Surrey, BC, Canada": [
-        49.18835,
-        -122.8438659
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.2641225,
-        -123.0905153
-    ],
-    "3817 Princess Avenue, Vancouver, BC, Canada": [
-        49.2779819,
-        -123.0916359
     ],
     "Emily Carr, Vancouver, BC, Canada": [
         49.2675802,
@@ -30146,5 +30106,109 @@
     "Fraserhood  Riley Park, Vancouver, BC, Canada": [
         49.2565594,
         -123.0900761
+    ],
+    "13685 102 Avenue, Surrey, BC, Canada": [
+        49.18835,
+        -122.8438659
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.2641225,
+        -123.0905153
+    ],
+    "3817 Princess Avenue, Vancouver, BC, Canada": [
+        49.2779819,
+        -123.0916359
+    ],
+    "8800 Hazelbridge Way, Richmond, BC, Canada": [
+        49.1870288,
+        -123.1323183
+    ],
+    "Morley Dr  Canada Way, Burnaby, BC, Canada": [
+        49.2302273,
+        -122.9485579
+    ],
+    "St  74 Avenue, Surrey, BC, Canada": [
+        49.1373503,
+        -122.8145427
+    ],
+    "1BR, Richmond, BC, Canada": [
+        49.163168,
+        -123.137414
+    ],
+    "2100  2br, BC, Canada": [
+        53.0912845,
+        -121.6809784
+    ],
+    "5111 GARDEN CITY Rd, Richmond, BC, Canada": [
+        49.1767545,
+        -123.1270577
+    ],
+    "580 West 24th Avenue, Vancouver, BC, Canada": [
+        49.2510249,
+        -123.1758356
+    ],
+    "Avenue., BC, Canada": [
+        49.2536239,
+        -123.0083314
+    ],
+    "77 Avenue, Surrey, Surrey, BC, Canada": [
+        49.1434833,
+        -122.7590798
+    ],
+    "Highland Ct, Burnaby, Burnaby, BC, Canada": [
+        49.2790652,
+        -122.9112532
+    ],
+    "22811 McLean Avenue, Richmond, BC, Canada": [
+        49.1739034,
+        -122.9699966
+    ],
+    "Bus Station. Vancouver, Vancouver, Vancouver, BC, Canada": [
+        49.2735297,
+        -123.097864
+    ],
+    "North Burnaby, BC, Canada": [
+        49.1923083,
+        -122.992645
+    ],
+    "2B  1B, Coquitlam, BC, Canada": [
+        49.2842958,
+        -122.793281
+    ],
+    "Gastown, Vancouver, Vancouver, BC, Canada": [
+        49.2836567,
+        -123.1062358
+    ],
+    "2BR  Den, Vancouver, BC, Canada": [
+        49.3537143,
+        -123.2276147
+    ],
+    "13350 Central Avenue, Surrey, BC, Canada": [
+        49.190149,
+        -122.852487
+    ],
+    "4880 Lougheed Hwy, Burnaby, BC, Canada": [
+        49.2568175,
+        -122.9480938
+    ],
+    "Edgar Cres, Vancouver, BC, Canada": [
+        49.246021,
+        -123.16301
+    ],
+    "Mcbain Avenue, Vancouver, Vancouver, BC, Canada": [
+        49.2477496,
+        -123.1614909
+    ],
+    "4890 Lougheed Hwy, Burnaby, BC, Canada": [
+        49.2657942,
+        -122.9945564
+    ],
+    "Robson Square, Vancouver, BC, Canada": [
+        49.2827594,
+        -123.1206682
+    ],
+    "1622 Grant St, Vancouver, BC, Canada": [
+        49.2712523,
+        -123.070981
     ]
 }
