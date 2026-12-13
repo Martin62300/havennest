@@ -28175,10 +28175,6 @@
         49.2519172,
         -123.0791588
     ],
-    "3528 Galloway Avenue, Coquitlam, BC, Canada": [
-        49.2960973,
-        -122.7408379
-    ],
     "the Cambie St St St, Vancouver, Vancouver, BC, Canada": [
         49.2831924,
         -123.109049
@@ -29018,10 +29014,6 @@
     "10440 Algonquin Dr, Richmond, BC, Canada": [
         49.1456365,
         -123.1101455
-    ],
-    "1758 Western Pkwy, Vancouver, BC, Canada": [
-        49.2698976,
-        -123.2459808
     ],
     "6537 TELFORD AVENUE, Burnaby, BC, Canada": [
         49.2243928,
@@ -30107,14 +30099,6 @@
         49.2565594,
         -123.0900761
     ],
-    "13685 102 Avenue, Surrey, BC, Canada": [
-        49.18835,
-        -122.8438659
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.2641225,
-        -123.0905153
-    ],
     "3817 Princess Avenue, Vancouver, BC, Canada": [
         49.2779819,
         -123.0916359
@@ -30171,10 +30155,6 @@
         49.1923083,
         -122.992645
     ],
-    "2B  1B, Coquitlam, BC, Canada": [
-        49.2842958,
-        -122.793281
-    ],
     "Gastown, Vancouver, Vancouver, BC, Canada": [
         49.2836567,
         -123.1062358
@@ -30210,5 +30190,137 @@
     "1622 Grant St, Vancouver, BC, Canada": [
         49.2712523,
         -123.070981
+    ],
+    "13685 102 Avenue, Surrey, BC, Canada": [
+        49.18835,
+        -122.8438659
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.2641225,
+        -123.0905153
+    ],
+    "58th Avenue, Vancouver, Vancouver, BC, Canada": [
+        49.2172391,
+        -123.0380488
+    ],
+    "broadway, Vancouver, Vancouver, BC, Canada": [
+        49.2618519,
+        -123.0691167
+    ],
+    "modern kitchen, Vancouver, BC, Canada": [
+        49.2812884,
+        -123.0557798
+    ],
+    "2950, Burnaby, BC, Canada": [
+        49.2433804,
+        -122.972545
+    ],
+    "and faculty, Vancouver, BC, Canada": [
+        49.2489075,
+        -123.000213
+    ],
+    "2B  1B, Coquitlam, BC, Canada": [
+        49.2842958,
+        -122.793281
+    ],
+    "elementary  secondary schools, BC, Canada": [
+        49.2370616,
+        -121.7646086
+    ],
+    "New West 312 Carnarvon St, New Westminster, BC, Canada": [
+        49.2054422,
+        -122.9065834
+    ],
+    "4 St, New Westminster, New Westminster, BC, Canada": [
+        49.2222938,
+        -122.8883063
+    ],
+    "10500 Number 4 Rd, Richmond, BC, Canada": [
+        49.1736378,
+        -123.1140112
+    ],
+    "St  61 Avenue, Surrey, BC, Canada": [
+        49.1132008,
+        -122.8613252
+    ],
+    "the seawall, Vancouver, Vancouver, BC, Canada": [
+        49.2893873,
+        -123.1142206
+    ],
+    "St  60 Avenue, Langley, BC, Canada": [
+        49.1112323,
+        -122.6792752
+    ],
+    "000, Surrey, BC, Canada": [
+        49.1913033,
+        -122.849143
+    ],
+    "8052 16 Avenue, BC, Canada": [
+        49.0311652,
+        -122.7462293
+    ],
+    "Frances St, Burnaby, Burnaby, BC, Canada": [
+        49.2792163,
+        -123.0072836
+    ],
+    "Balmoral St  53 Rd, Vancouver, BC, Canada": [
+        49.2210861,
+        -123.0684405
+    ],
+    "3528 Galloway Avenue, Coquitlam, BC, Canada": [
+        49.2960973,
+        -122.7408379
+    ],
+    "Frederick Ave  Imperial St, Burnaby, BC, Canada": [
+        49.2220072,
+        -123.001499
+    ],
+    "13 St  St, BC, Canada": [
+        50.2646116,
+        -119.2486585
+    ],
+    "23 Rd, West Vancouver, BC, Canada": [
+        49.3311208,
+        -123.159479
+    ],
+    "harbour, West Vancouver, BC, Canada": [
+        49.35,
+        -123.266667
+    ],
+    "995, Burnaby, BC, Canada": [
+        49.2433804,
+        -122.972545
+    ],
+    "gyms, Vancouver, BC, Canada": [
+        49.0853931,
+        -123.0839554
+    ],
+    "63 Rd, Vancouver, Vancouver, BC, Canada": [
+        49.2608724,
+        -123.113952
+    ],
+    "Richmond Centre, Richmond, BC, Canada": [
+        49.1672258,
+        -123.1384721
+    ],
+    "21 St  Carnarvon St, Vancouver, BC, Canada": [
+        49.2296887,
+        -123.1735839
+    ],
+    "Grand Blvd  13 Rd, Vancouver, North Vancouver, BC, Canada": [
+        49.3215208,
+        -123.0594738
+    ],
+    "Blue Mountain  Austin 633 Blue Mountain, BC, Canada": [
+        49.2487023,
+        -122.8685115
+    ],
+    "1758 Western Pkwy, Vancouver, BC, Canada": [
+        49.2698976,
+        -123.2459808
+    ],
+    "3205 West 35th Avenue, Vancouver, BC, Canada": [
+        49.240663,
+        -123.1760595
     ]
 }
