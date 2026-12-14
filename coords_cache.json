@@ -22875,10 +22875,6 @@
         49.3251568,
         -123.0918227
     ],
-    "6971 Elmbridge Way, Richmond, BC, Canada": [
-        49.1732286,
-        -123.148129
-    ],
     "16561 17A Avenue, Surrey, BC, Canada": [
         49.0341292,
         -122.7647826
@@ -28739,10 +28735,6 @@
         49.2989239,
         -123.0324152
     ],
-    "458 West 63rd Avenue, Vancouver, BC, Canada": [
-        49.2129271,
-        -123.1158355
-    ],
     "2333 Marine Dr, West Vancouver, BC, Canada": [
         49.3267464,
         -123.1423707
@@ -30099,10 +30091,6 @@
         49.2565594,
         -123.0900761
     ],
-    "3817 Princess Avenue, Vancouver, BC, Canada": [
-        49.2779819,
-        -123.0916359
-    ],
     "8800 Hazelbridge Way, Richmond, BC, Canada": [
         49.1870288,
         -123.1323183
@@ -30190,14 +30178,6 @@
     "1622 Grant St, Vancouver, BC, Canada": [
         49.2712523,
         -123.070981
-    ],
-    "13685 102 Avenue, Surrey, BC, Canada": [
-        49.18835,
-        -122.8438659
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.2641225,
-        -123.0905153
     ],
     "58th Avenue, Vancouver, Vancouver, BC, Canada": [
         49.2172391,
@@ -30322,5 +30302,109 @@
     "3205 West 35th Avenue, Vancouver, BC, Canada": [
         49.240663,
         -123.1760595
+    ],
+    "13685 102 Avenue, Surrey, BC, Canada": [
+        49.18835,
+        -122.8438659
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.2641225,
+        -123.0905153
+    ],
+    "3817 Princess Avenue, Vancouver, BC, Canada": [
+        49.2779819,
+        -123.0916359
+    ],
+    "5535 Hastings St, Burnaby, BC, Canada": [
+        49.2806322,
+        -122.9827162
+    ],
+    "Garage, Surrey, Surrey, BC, Canada": [
+        49.0464385,
+        -122.7767801
+    ],
+    "4982 Cliffridge Avenue, Vancouver, North Vancouver, BC, Canada": [
+        49.3613304,
+        -123.1003969
+    ],
+    "25 Avenue, Surrey, BC, Canada": [
+        49.0477669,
+        -122.7717845
+    ],
+    "458 West 63rd Avenue, Vancouver, BC, Canada": [
+        49.2129271,
+        -123.1158355
+    ],
+    "6971 Elmbridge Way, Richmond, BC, Canada": [
+        49.1732286,
+        -123.148129
+    ],
+    "128 A St  108 Ave, Surrey, BC, Canada": [
+        49.1913033,
+        -122.849143
+    ],
+    "surrey, Surrey, BC, Canada": [
+        49.1080121,
+        -122.8899155
+    ],
+    "city view, West Vancouver, West Vancouver, BC, Canada": [
+        49.2836434,
+        -123.1249331
+    ],
+    "800, Burnaby, BC, Canada": [
+        49.2433804,
+        -122.972545
+    ],
+    "13280 90 Avenue, Surrey, BC, Canada": [
+        49.1661446,
+        -122.8547095
+    ],
+    "1450 9 th, BC, Canada": [
+        49.0798181,
+        -121.9677769
+    ],
+    "Grandview Corners, Surrey, Surrey, BC, Canada": [
+        49.0421092,
+        -122.7799952
+    ],
+    "living, Vancouver, BC, Canada": [
+        49.2896407,
+        -123.1181406
+    ],
+    "water  Wi, Vancouver, BC, Canada": [
+        49.2835926,
+        -123.1044434
+    ],
+    "yard, Coquitlam, BC, Canada": [
+        49.2235049,
+        -122.8437007
+    ],
+    "range, Surrey, BC, Canada": [
+        49.0929368,
+        -122.6928062
+    ],
+    "clean, Vancouver, North Vancouver, North Vancouver, BC, Canada": [
+        49.324498,
+        -123.0725352
+    ],
+    "699, Vancouver, BC, Canada": [
+        49.2608724,
+        -123.113952
+    ],
+    "000, North Vancouver, BC, Canada": [
+        49.3206294,
+        -123.0737925
+    ],
+    "Sophia St, Vancouver, BC, Canada": [
+        49.2353833,
+        -123.099437
+    ],
+    "12th Avenue, Vancouver, Vancouver, BC, Canada": [
+        49.2617838,
+        -123.1945032
+    ],
+    "Keefer Block 189 Keefer St, Vancouver, BC, Canada": [
+        49.2796937,
+        -123.1001922
     ]
 }
