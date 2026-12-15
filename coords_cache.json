@@ -25095,10 +25095,6 @@
         49.2738945,
         -123.0209265
     ],
-    "3622 West 18th Avenue, Vancouver, BC, Canada": [
-        49.2562494,
-        -123.1858669
-    ],
     "McKay Avenue, Burnaby, Burnaby, BC, Canada": [
         49.2245547,
         -123.0081305
@@ -30303,18 +30299,6 @@
         49.240663,
         -123.1760595
     ],
-    "13685 102 Avenue, Surrey, BC, Canada": [
-        49.18835,
-        -122.8438659
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.2641225,
-        -123.0905153
-    ],
-    "3817 Princess Avenue, Vancouver, BC, Canada": [
-        49.2779819,
-        -123.0916359
-    ],
     "5535 Hastings St, Burnaby, BC, Canada": [
         49.2806322,
         -122.9827162
@@ -30406,5 +30390,61 @@
     "Keefer Block 189 Keefer St, Vancouver, BC, Canada": [
         49.2796937,
         -123.1001922
+    ],
+    "13685 102 Avenue, Surrey, BC, Canada": [
+        49.18835,
+        -122.8438659
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.2641225,
+        -123.0905153
+    ],
+    "3817 Princess Avenue, Vancouver, BC, Canada": [
+        49.2779819,
+        -123.0916359
+    ],
+    "South Surrey delta  surrey, Surrey, BC, Canada": [
+        49.1000711,
+        -122.8870239
+    ],
+    "Dining, Vancouver, BC, Canada": [
+        49.2672456,
+        -123.1131139
+    ],
+    "181 W. 1 St, Vancouver, BC, Canada": [
+        49.2608724,
+        -123.113952
+    ],
+    "1405 Haro St, Vancouver, BC, Canada": [
+        49.2874286,
+        -123.1309961
+    ],
+    "quality of, Vancouver, Vancouver, BC, Canada": [
+        49.2771142,
+        -123.126848
+    ],
+    "100 Avenue  King George Blvd, Surrey, BC, Canada": [
+        49.207094,
+        -122.8584507
+    ],
+    "Brentlawn Dr, Burnaby, BC, Canada": [
+        49.2683179,
+        -122.9963437
+    ],
+    "mainland St, Vancouver, Vancouver, BC, Canada": [
+        49.2755826,
+        -123.1205503
+    ],
+    "Westminster Hwy  Number 3 Rd, Richmond, BC, Canada": [
+        49.1697902,
+        -123.1367348
+    ],
+    "928 Beatty St, Vancouver, BC, Canada": [
+        49.2758471,
+        -123.1151456
+    ],
+    "3622 West 18th Avenue, Vancouver, BC, Canada": [
+        49.2562494,
+        -123.1858669
     ]
 }
