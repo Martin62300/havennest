@@ -15131,10 +15131,6 @@
         49.2477944,
         -122.7289306
     ],
-    "5983 Gray Avenue, Vancouver, BC, Canada": [
-        49.2522009,
-        -123.2351416
-    ],
     "3500 BLENHEIM St, Vancouver, BC, Canada": [
         49.2606381,
         -123.1780028
@@ -29267,10 +29263,6 @@
         49.1589347,
         -122.6579221
     ],
-    "2743 East 5th Avenue, Vancouver, BC, Canada": [
-        49.2659988,
-        -123.0716396
-    ],
     "2390, Burnaby, BC, Canada": [
         49.2433804,
         -122.972545
@@ -30035,10 +30027,6 @@
         49.1913033,
         -122.849143
     ],
-    "West Port Moody, Port Moody, BC, Canada": [
-        49.312717,
-        -122.8261137
-    ],
     "Sutherland Secondary School, North Vancouver, BC, Canada": [
         49.3256607,
         -123.0526934
@@ -30399,14 +30387,6 @@
         49.2562494,
         -123.1858669
     ],
-    "13685 102 Avenue, Surrey, BC, Canada": [
-        49.18835,
-        -122.8438659
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.1252042,
-        -123.1918881
-    ],
     "3817 Princess Avenue, Vancouver, BC, Canada": [
         49.2779819,
         -123.0916359
@@ -30530,5 +30510,13 @@
     "BBQ, Vancouver, BC, Canada": [
         49.2382172,
         -123.032139
+    ],
+    "13685 102 Avenue, Surrey, BC, Canada": [
+        49.18835,
+        -122.8438659
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.2641225,
+        -123.0905153
     ]
 }
