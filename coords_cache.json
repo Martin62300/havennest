@@ -25043,10 +25043,6 @@
         49.2293313,
         -123.1187868
     ],
-    "6537 Telford Avenue, Burnaby, BC, Canada": [
-        49.2243928,
-        -123.0047933
-    ],
     "708 West 59th Avenue, Vancouver, BC, Canada": [
         49.2167414,
         -123.1208373
@@ -26846,10 +26842,6 @@
     "high, Burnaby, BC, Canada": [
         49.2774397,
         -122.9072025
-    ],
-    "Burquitlam Station, Coquitlam, BC, Canada": [
-        49.2613584,
-        -122.8898923
     ],
     "30, Langley, Langley, BC, Canada": [
         49.169126,
@@ -29959,17 +29951,9 @@
         49.2035612,
         -122.9091637
     ],
-    "3260 E. 5TH Avenue, Vancouver, BC, Canada": [
-        49.2653699,
-        -123.0350447
-    ],
     "232 SIXTH St, New Westminster, BC, Canada": [
         49.2080668,
         -122.9144925
-    ],
-    "3358 BALLARD Avenue, Coquitlam, BC, Canada": [
-        49.2911395,
-        -122.7582463
     ],
     "60, Vancouver, BC, Canada": [
         49.2608724,
@@ -29994,10 +29978,6 @@
     "122 St, New Westminster, New Westminster, BC, Canada": [
         49.2107393,
         -122.9039491
-    ],
-    "6080 McKay Avenue, Burnaby, BC, Canada": [
-        49.2107502,
-        -123.0086903
     ],
     "King Edward Area Vancouver, Vancouver, Vancouver, BC, Canada": [
         49.2498333,
@@ -30026,10 +30006,6 @@
     "Bed  One, BC, Canada": [
         50.1145812,
         -125.236965
-    ],
-    "Den  One, Vancouver, BC, Canada": [
-        49.3537143,
-        -123.2276147
     ],
     "1990, Vancouver, BC, Canada": [
         49.2608724,
@@ -30143,10 +30119,6 @@
         49.2836567,
         -123.1062358
     ],
-    "2BR  Den, Vancouver, BC, Canada": [
-        49.3537143,
-        -123.2276147
-    ],
     "13350 Central Avenue, Surrey, BC, Canada": [
         49.190149,
         -122.852487
@@ -30195,10 +30167,6 @@
         49.2489075,
         -123.000213
     ],
-    "2B  1B, Coquitlam, BC, Canada": [
-        49.2842958,
-        -122.793281
-    ],
     "elementary  secondary schools, BC, Canada": [
         49.2370616,
         -121.7646086
@@ -30242,10 +30210,6 @@
     "Balmoral St  53 Rd, Vancouver, BC, Canada": [
         49.2210861,
         -123.0684405
-    ],
-    "3528 Galloway Avenue, Coquitlam, BC, Canada": [
-        49.2960973,
-        -122.7408379
     ],
     "Frederick Ave  Imperial St, Burnaby, BC, Canada": [
         49.2220072,
@@ -30391,18 +30355,6 @@
         49.2796937,
         -123.1001922
     ],
-    "13685 102 Avenue, Surrey, BC, Canada": [
-        49.18835,
-        -122.8438659
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.2641225,
-        -123.0905153
-    ],
-    "3817 Princess Avenue, Vancouver, BC, Canada": [
-        49.2779819,
-        -123.0916359
-    ],
     "South Surrey delta  surrey, Surrey, BC, Canada": [
         49.1000711,
         -122.8870239
@@ -30446,5 +30398,137 @@
     "3622 West 18th Avenue, Vancouver, BC, Canada": [
         49.2562494,
         -123.1858669
+    ],
+    "13685 102 Avenue, Surrey, BC, Canada": [
+        49.18835,
+        -122.8438659
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.1252042,
+        -123.1918881
+    ],
+    "3817 Princess Avenue, Vancouver, BC, Canada": [
+        49.2779819,
+        -123.0916359
+    ],
+    "6080 McKay Avenue, Burnaby, BC, Canada": [
+        49.2283281,
+        -123.0035373
+    ],
+    "2B  1B, Coquitlam, BC, Canada": [
+        49.2842958,
+        -122.793281
+    ],
+    "family, New Westminster, New Westminster, BC, Canada": [
+        49.2115719,
+        -122.9372195
+    ],
+    "bath Vancouver 2BR, Vancouver, BC, Canada": [
+        49.1892295,
+        -123.0899127
+    ],
+    "Den  One, Vancouver, BC, Canada": [
+        49.3537143,
+        -123.2276147
+    ],
+    "104 avenue  128 St, Surrey, BC, Canada": [
+        49.1915197,
+        -122.7779161
+    ],
+    "Dining, White Rock, BC, Canada": [
+        49.0292406,
+        -122.8000061
+    ],
+    "Burquitlam Station, Coquitlam, BC, Canada": [
+        49.2613584,
+        -122.8898923
+    ],
+    "6537 Telford Avenue, Burnaby, BC, Canada": [
+        49.2243928,
+        -123.0047933
+    ],
+    "3528 Galloway Avenue, Coquitlam, BC, Canada": [
+        49.2960973,
+        -122.7408379
+    ],
+    "Gilpin St, Burnaby, BC, Canada": [
+        49.241835,
+        -122.9824435
+    ],
+    "Inman avenue, Burnaby, Burnaby, BC, Canada": [
+        49.236982,
+        -123.0158619
+    ],
+    "WESTERN PARKWAY, Vancouver, BC, Canada": [
+        49.2698976,
+        -123.2459808
+    ],
+    "134 St  98 Avenue, BC, Canada": [
+        56.2444326,
+        -120.852745
+    ],
+    "29A Ave  184 St, Surrey, BC, Canada": [
+        49.1913033,
+        -122.849143
+    ],
+    "cats  dogs, BC, Canada": [
+        49.2812787,
+        -123.0559918
+    ],
+    "152 St  24 Avenue, BC, Canada": [
+        49.0455295,
+        -122.8005186
+    ],
+    "1759 Pekrul Pl, Port Coquitlam, BC, Canada": [
+        49.2487145,
+        -122.7648618
+    ],
+    "1000, Burnaby, BC, Canada": [
+        49.2433804,
+        -122.972545
+    ],
+    "1650 delta  surrey, BC, Canada": [
+        49.1000711,
+        -122.8870239
+    ],
+    "3358 BALLARD Avenue, Coquitlam, BC, Canada": [
+        49.2911395,
+        -122.7582463
+    ],
+    "3260 E. 5TH Avenue, Vancouver, BC, Canada": [
+        49.2653699,
+        -123.0350447
+    ],
+    "1480 HOWE St, Vancouver, BC, Canada": [
+        49.2800115,
+        -123.1238576
+    ],
+    "16 Ave  145 St, White Rock, BC, Canada": [
+        49.0235357,
+        -122.797924
+    ],
+    "King Ed, Vancouver, BC, Canada": [
+        49.2179922,
+        -122.9492451
+    ],
+    "2BR  Den, Vancouver, BC, Canada": [
+        49.3537143,
+        -123.2276147
+    ],
+    "shops, North Vancouver, BC, Canada": [
+        49.3085579,
+        -123.0420541
+    ],
+    "Ocean, Vancouver, BC, Canada": [
+        49.2714965,
+        -123.1341744
+    ],
+    "bd, Vancouver, BC, Canada": [
+        49.2608724,
+        -123.113952
+    ],
+    "BBQ, Vancouver, BC, Canada": [
+        49.2382172,
+        -123.032139
     ]
 }
