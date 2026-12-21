@@ -7971,10 +7971,6 @@
         49.2258652,
         -122.9725047
     ],
-    "1115 West 48th Avenue, Vancouver, BC, Canada": [
-        49.2278204,
-        -123.1307813
-    ],
     "7123 11 Avenue, BC, Canada": [
         50.2470271,
         -119.2543663
@@ -23799,10 +23795,6 @@
         49.2150403,
         -122.9749944
     ],
-    "5932 Patterson Avenue, Burnaby, BC, Canada": [
-        49.2304056,
-        -123.0122951
-    ],
     "46  121.8, Vancouver, BC, Canada": [
         49.2012522,
         -123.1373481
@@ -24314,10 +24306,6 @@
     "8677 Capstan Way, Richmond, BC, Canada": [
         49.1875523,
         -123.1233983
-    ],
-    "5629 Birney Avenue, Vancouver, BC, Canada": [
-        49.2547259,
-        -123.2310279
     ],
     "3202 East 5th Avenue, Vancouver, BC, Canada": [
         49.266419,
@@ -24835,10 +24823,6 @@
         49.3513765,
         -123.267175
     ],
-    "1740 Howard Avenue, Burnaby, BC, Canada": [
-        49.2773032,
-        -122.9837194
-    ],
     "Ridgeway Elementary, Vancouver, North Vancouver, North Vancouver, BC, Canada": [
         49.315187,
         -123.0616413
@@ -24862,14 +24846,6 @@
     "2BR, Maple Ridge, Maple Ridge, BC, Canada": [
         49.2211609,
         -122.6346014
-    ],
-    "4024 West 16th Avenue, Vancouver, BC, Canada": [
-        49.2577548,
-        -123.1942987
-    ],
-    "1919 West 42nd Avenue, Vancouver, BC, Canada": [
-        49.2337492,
-        -123.1499048
     ],
     "1719 London St, BC, Canada": [
         49.2079834,
@@ -25198,10 +25174,6 @@
     "E 26th Ave, Vancouver, BC, Canada": [
         49.2475598,
         -123.0890035
-    ],
-    "9688 University Cres, Burnaby, BC, Canada": [
-        49.2794076,
-        -122.9051373
     ],
     "E 38th Ave, Vancouver, BC, Canada": [
         49.2363041,
@@ -28787,10 +28759,6 @@
         49.1913033,
         -122.849143
     ],
-    "2256 Inglewood Avenue, West Vancouver, BC, Canada": [
-        49.3345667,
-        -123.1604786
-    ],
     "1955 Alpha Way, Burnaby, BC, Canada": [
         49.2668307,
         -123.0003775
@@ -29479,10 +29447,6 @@
         49.2067726,
         -122.9108818
     ],
-    "2311 Beta Avenue, Burnaby, BC, Canada": [
-        49.2730283,
-        -122.9959332
-    ],
     "transit, Burnaby, BC, Canada": [
         49.2725758,
         -123.0207491
@@ -30123,10 +30087,6 @@
         49.2477496,
         -123.1614909
     ],
-    "4890 Lougheed Hwy, Burnaby, BC, Canada": [
-        49.2657942,
-        -122.9945564
-    ],
     "Robson Square, Vancouver, BC, Canada": [
         49.2827594,
         -123.1206682
@@ -30383,10 +30343,6 @@
         49.2758471,
         -123.1151456
     ],
-    "3622 West 18th Avenue, Vancouver, BC, Canada": [
-        49.2562494,
-        -123.1858669
-    ],
     "6080 McKay Avenue, Burnaby, BC, Canada": [
         49.2283281,
         -123.0035373
@@ -30418,10 +30374,6 @@
     "Burquitlam Station, Coquitlam, BC, Canada": [
         49.2613584,
         -122.8898923
-    ],
-    "6537 Telford Avenue, Burnaby, BC, Canada": [
-        49.2243928,
-        -123.0047933
     ],
     "3528 Galloway Avenue, Coquitlam, BC, Canada": [
         49.2960973,
@@ -30507,18 +30459,6 @@
         49.2382172,
         -123.032139
     ],
-    "13685 102 Avenue, Surrey, BC, Canada": [
-        49.18835,
-        -122.8438659
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.2641225,
-        -123.0905153
-    ],
-    "3817 Princess Avenue, Vancouver, BC, Canada": [
-        49.2779819,
-        -123.0916359
-    ],
     "Cardero St, Vancouver, BC, Canada": [
         49.2876849,
         -123.1349743
@@ -30578,5 +30518,221 @@
     "hub of New Westminster, New Westminster, New Westminster, BC, Canada": [
         49.2012977,
         -122.911215
+    ],
+    "13685 102 Avenue, Surrey, BC, Canada": [
+        49.18835,
+        -122.8438659
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.2641225,
+        -123.0905153
+    ],
+    "3817 Princess Avenue, Vancouver, BC, Canada": [
+        49.2779819,
+        -123.0916359
+    ],
+    "Vancouver  Joyce, BC, Canada": [
+        49.2330674,
+        -123.0365185
+    ],
+    "living space, BC, Canada": [
+        48.9930542,
+        -123.816765
+    ],
+    "2bd, Burnaby, BC, Canada": [
+        49.2433804,
+        -122.972545
+    ],
+    "680, Surrey, BC, Canada": [
+        49.1913033,
+        -122.849143
+    ],
+    "3606 Aldercrest Dr, North Vancouver, BC, Canada": [
+        49.3079817,
+        -122.9692866
+    ],
+    "Raven Woods Dr, Vancouver, North Vancouver, North Vancouver, BC, Canada": [
+        49.3056283,
+        -122.9712997
+    ],
+    "1255 Seymour St  Granville St, Vancouver, BC, Canada": [
+        49.2797503,
+        -123.1201704
+    ],
+    "290 765 Duthie Avenue, Burnaby, BC, Canada": [
+        49.2753364,
+        -122.9535923
+    ],
+    "Union St, Burnaby, Burnaby, BC, Canada": [
+        49.2773728,
+        -122.9484692
+    ],
+    "access to, Vancouver, Vancouver, BC, Canada": [
+        49.400496,
+        -123.3186983
+    ],
+    "100 200 Westhill Pl, Port Moody, BC, Canada": [
+        49.2838952,
+        -122.8776297
+    ],
+    "Simon Fraser Ct, Port Moody, Port Moody, BC, Canada": [
+        49.2831216,
+        -122.87851
+    ],
+    "Main  Upper, Vancouver, North Vancouver, BC, Canada": [
+        49.3683551,
+        -123.1011902
+    ],
+    "Howe St 1010 Howe St, Vancouver, BC, Canada": [
+        49.2868766,
+        -123.113392
+    ],
+    "Richard St, Vancouver, Vancouver, BC, Canada": [
+        49.2440229,
+        -122.8833298
+    ],
+    "3622 West 18th Avenue, Vancouver, BC, Canada": [
+        49.2562494,
+        -123.1858669
+    ],
+    "1148 HEFFLEY Cres, Coquitlam, BC, Canada": [
+        49.2806557,
+        -122.7917368
+    ],
+    "24069 110 Avenue, Maple Ridge, Maple Ridge, BC, Canada": [
+        49.20212,
+        -122.5225839
+    ],
+    "125 East 14th St, Vancouver, North Vancouver, BC, Canada": [
+        49.3210177,
+        -123.0719332
+    ],
+    "Homer St  smithe St, Vancouver, BC, Canada": [
+        49.2784099,
+        -123.1181507
+    ],
+    "1115 West 48th Avenue, Vancouver, BC, Canada": [
+        49.2278204,
+        -123.1307813
+    ],
+    "Eagles Dr, Vancouver, BC, Canada": [
+        49.2328095,
+        -122.9657048
+    ],
+    "6537 Telford Avenue, Burnaby, BC, Canada": [
+        49.2243928,
+        -123.0047933
+    ],
+    "5904 Sumas St, Burnaby, BC, Canada": [
+        49.2654328,
+        -122.9731562
+    ],
+    "5932 Patterson Avenue, Burnaby, BC, Canada": [
+        49.2304056,
+        -123.0122951
+    ],
+    "1919 West 42nd Avenue, Vancouver, BC, Canada": [
+        49.2337492,
+        -123.1499048
+    ],
+    "5629 Birney Avenue, Vancouver, BC, Canada": [
+        49.2547259,
+        -123.2310279
+    ],
+    "170 Dr, West Vancouver, BC, Canada": [
+        49.364192,
+        -123.1202836
+    ],
+    "1740 Howard Avenue, Burnaby, BC, Canada": [
+        49.2773032,
+        -122.9837194
+    ],
+    "7553 Yukon St, Vancouver, BC, Canada": [
+        49.2079414,
+        -123.1152115
+    ],
+    "846 West 69th Avenue, Vancouver, BC, Canada": [
+        49.2093474,
+        -123.122262
+    ],
+    "4024 West 16th Avenue, Vancouver, BC, Canada": [
+        49.2577548,
+        -123.1942987
+    ],
+    "2379 Constantine Pl, West Vancouver, BC, Canada": [
+        49.3477573,
+        -123.1768335
+    ],
+    "9688 University Cres, Burnaby, BC, Canada": [
+        49.2794076,
+        -122.9051373
+    ],
+    "4224 Rockridge Cres, West Vancouver, BC, Canada": [
+        49.3481841,
+        -123.2402324
+    ],
+    "720 East 3rd St, Vancouver, North Vancouver, BC, Canada": [
+        49.3088764,
+        -123.0590392
+    ],
+    "2311 Beta Avenue, Burnaby, BC, Canada": [
+        49.2732359,
+        -122.9982234
+    ],
+    "3531 33rd Avenue, Vancouver, BC, Canada": [
+        49.2426299,
+        -123.1831967
+    ],
+    "4890 Lougheed Hwy, Burnaby, BC, Canada": [
+        49.2648852,
+        -122.9807754
+    ],
+    "7969 Cambie St, Vancouver, BC, Canada": [
+        49.2126197,
+        -123.1174904
+    ],
+    "4891 Inman Avenue, Burnaby, BC, Canada": [
+        49.2401003,
+        -123.0162494
+    ],
+    "2923 Tower Hill Cres, West Vancouver, BC, Canada": [
+        49.3435501,
+        -123.1921421
+    ],
+    "15230 Guildford Dr, Surrey, BC, Canada": [
+        49.1961691,
+        -122.7974968
+    ],
+    "1368 Burnside Rd, West Vancouver, BC, Canada": [
+        49.3502685,
+        -123.1485071
+    ],
+    "927 Eighth Avenue, New Westminster, BC, Canada": [
+        49.2127962,
+        -122.9305329
+    ],
+    "2256 Inglewood Avenue, West Vancouver, BC, Canada": [
+        49.3345667,
+        -123.1604786
+    ],
+    "20834 80 Avenue, Langley, BC, Canada": [
+        49.1482296,
+        -122.6776323
+    ],
+    "1020 Eyremount Dr, West Vancouver, BC, Canada": [
+        49.353021,
+        -123.1387124
+    ],
+    "10777 138 St, Surrey, BC, Canada": [
+        49.1691507,
+        -122.8402674
+    ],
+    "1155 SEYMOUR St, Vancouver, BC, Canada": [
+        49.277238,
+        -123.124653
+    ],
+    "ABBOTT St  EXPO BLVD, Vancouver, BC, Canada": [
+        49.2788117,
+        -123.1080424
     ]
 }
