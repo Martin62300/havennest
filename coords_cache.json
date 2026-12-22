@@ -22447,10 +22447,6 @@
         49.2779085,
         -123.1089417
     ],
-    "13438 Central Avenue, Surrey, BC, Canada": [
-        49.1899174,
-        -122.8504923
-    ],
     "5155 Watling St, Burnaby, Burnaby, BC, Canada": [
         49.2164853,
         -122.9911952
@@ -30519,18 +30515,6 @@
         49.2012977,
         -122.911215
     ],
-    "13685 102 Avenue, Surrey, BC, Canada": [
-        49.18835,
-        -122.8438659
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.2641225,
-        -123.0905153
-    ],
-    "3817 Princess Avenue, Vancouver, BC, Canada": [
-        49.2779819,
-        -123.0916359
-    ],
     "Vancouver  Joyce, BC, Canada": [
         49.2330674,
         -123.0365185
@@ -30734,5 +30718,157 @@
     "ABBOTT St  EXPO BLVD, Vancouver, BC, Canada": [
         49.2788117,
         -123.1080424
+    ],
+    "13685 102 Avenue, Surrey, BC, Canada": [
+        49.18835,
+        -122.8438659
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.2641225,
+        -123.0905153
+    ],
+    "3817 Princess Avenue, Vancouver, BC, Canada": [
+        49.2779819,
+        -123.0916359
+    ],
+    "13438 Central Avenue, Surrey, BC, Canada": [
+        49.1899174,
+        -122.8504923
+    ],
+    "St  85 Avenue, Surrey, BC, Canada": [
+        49.158655,
+        -122.7860703
+    ],
+    "Rent, Burnaby, BC, Canada": [
+        49.2195596,
+        -122.971759
+    ],
+    "105 a Avenue, Surrey, BC, Canada": [
+        49.1854274,
+        -122.7259408
+    ],
+    "3750 W 20th Ave, Vancouver, BC, Canada": [
+        49.2533245,
+        -123.1164237
+    ],
+    "Keith St, Burnaby, BC, Canada": [
+        49.2067717,
+        -123.0202635
+    ],
+    "Water, Langley, Langley, BC, Canada": [
+        49.0109289,
+        -122.6380772
+    ],
+    "Sauna, Vancouver, BC, Canada": [
+        49.2202925,
+        -122.9289587
+    ],
+    "Pool, West Vancouver, BC, Canada": [
+        49.3330883,
+        -123.1184816
+    ],
+    "Ocean, West Vancouver, West Vancouver, BC, Canada": [
+        49.3520978,
+        -123.267
+    ],
+    "2088 Barclay St, Vancouver, BC, Canada": [
+        49.2925236,
+        -123.1418728
+    ],
+    "1001 Homer St, Vancouver, BC, Canada": [
+        49.2772896,
+        -123.1206219
+    ],
+    "mountains, Vancouver, Vancouver, BC, Canada": [
+        49.5013735,
+        -123.0706573
+    ],
+    "Waterfront, West Vancouver, BC, Canada": [
+        49.326917,
+        -123.1551806
+    ],
+    "Coal Harbour 2BR, Vancouver, BC, Canada": [
+        49.2894409,
+        -123.1249202
+    ],
+    "Theatre, Vancouver, BC, Canada": [
+        49.2803131,
+        -123.113161
+    ],
+    "Den  2BA, Vancouver, BC, Canada": [
+        49.3537143,
+        -123.2276147
+    ],
+    "Aberdeen Centre, Richmond, BC, Canada": [
+        49.1838165,
+        -123.1337771
+    ],
+    "135 650, Surrey, Surrey, BC, Canada": [
+        49.1384741,
+        -122.848415
+    ],
+    "76 Avenue  208 St, Langley, BC, Canada": [
+        49.1410905,
+        -122.6613832
+    ],
+    "Eastleigh Cres, Langley, BC, Canada": [
+        49.1056551,
+        -122.6489778
+    ],
+    "206 St, Langley, Langley, BC, Canada": [
+        49.0966384,
+        -122.6518107
+    ],
+    "20 Avenue, White Rock, White Rock, BC, Canada": [
+        49.0283688,
+        -122.7929612
+    ],
+    "85 Avenue  157 St, BC, Canada": [
+        56.2318323,
+        -120.8304756
+    ],
+    "120 A St  80 Ave, Surrey, BC, Canada": [
+        49.1913033,
+        -122.849143
+    ],
+    "Oak, Vancouver, Vancouver, BC, Canada": [
+        49.1973016,
+        -123.1218046
+    ],
+    "Yard, Burnaby, BC, Canada": [
+        49.2606888,
+        -122.996234
+    ],
+    "Pool, Burnaby, Burnaby, BC, Canada": [
+        49.2308846,
+        -122.931309
+    ],
+    "to, Port Coquitlam, BC, Canada": [
+        49.2621643,
+        -122.780542
+    ],
+    "Yard, Surrey, Surrey, BC, Canada": [
+        49.2146868,
+        -122.849685
+    ],
+    "Ride, Surrey, Surrey, BC, Canada": [
+        49.0435291,
+        -122.819865
+    ],
+    "Off, Vancouver, North Vancouver, North Vancouver, BC, Canada": [
+        49.3125929,
+        -123.0847353
+    ],
+    "Park Yard, Coquitlam, BC, Canada": [
+        49.2310537,
+        -122.8128989
+    ],
+    "freezer, Vancouver, Vancouver, BC, Canada": [
+        49.2824768,
+        -123.0675809
+    ],
+    "4br, Vancouver, BC, Canada": [
+        49.2608724,
+        -123.113952
     ]
 }
