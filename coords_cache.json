@@ -28795,10 +28795,6 @@
         49.2433804,
         -122.972545
     ],
-    "4326 W.10th Avenue, Vancouver, BC, Canada": [
-        49.2635114,
-        -123.2038391
-    ],
     "Eastleigh Cres  Glover Rd, Langley, BC, Canada": [
         49.1075959,
         -122.6512816
@@ -30719,14 +30715,6 @@
         49.2788117,
         -123.1080424
     ],
-    "13685 102 Avenue, Surrey, BC, Canada": [
-        49.18835,
-        -122.8438659
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.2641225,
-        -123.0905153
-    ],
     "3817 Princess Avenue, Vancouver, BC, Canada": [
         49.2779819,
         -123.0916359
@@ -30870,5 +30858,121 @@
     "4br, Vancouver, BC, Canada": [
         49.2608724,
         -123.113952
+    ],
+    "13685 102 Avenue, Surrey, BC, Canada": [
+        49.18835,
+        -122.8438659
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.2641225,
+        -123.0905153
+    ],
+    "85 Avenue, Surrey, BC, Canada": [
+        49.1578185,
+        -122.7500562
+    ],
+    "fraser Hwy, Surrey, Surrey, BC, Canada": [
+        49.1545957,
+        -122.7719757
+    ],
+    "Port Moody, Port Moody, Port Moody, BC, Canada": [
+        49.2823162,
+        -122.82998
+    ],
+    "7445 120 St, Surrey, BC, Canada": [
+        49.1385537,
+        -122.890687
+    ],
+    "Dewdney Trunk Rd, Maple Ridge, Maple Ridge, BC, Canada": [
+        49.2199401,
+        -122.429182
+    ],
+    "Maple St, Vancouver, Vancouver, BC, Canada": [
+        49.2256424,
+        -123.1523736
+    ],
+    "10499 university Dr, Surrey, BC, Canada": [
+        49.1928639,
+        -122.8514288
+    ],
+    "lkr 8188 Fraser St, Vancouver, BC, Canada": [
+        49.2560466,
+        -123.090063
+    ],
+    "Powell St  Main St, Vancouver, BC, Canada": [
+        49.2827146,
+        -123.0997699
+    ],
+    "pritchett pl, Coquitlam, BC, Canada": [
+        49.3059458,
+        -122.7534264
+    ],
+    "Dayton St, Coquitlam, Coquitlam, BC, Canada": [
+        49.303472,
+        -122.7519189
+    ],
+    "Keefer St  Main St, Vancouver, BC, Canada": [
+        49.2789761,
+        -123.0999356
+    ],
+    "82 Avenue  120 St, BC, Canada": [
+        56.2661902,
+        -120.8422366
+    ],
+    "Acorn Avenue, Burnaby, BC, Canada": [
+        49.2174206,
+        -122.9557148
+    ],
+    "1980, Burnaby, BC, Canada": [
+        49.2433804,
+        -122.972545
+    ],
+    "C 433 SW MARINE Dr, Vancouver, BC, Canada": [
+        49.2031527,
+        -123.1336846
+    ],
+    "1700 burnaby, Coquitlam, BC, Canada": [
+        49.2421717,
+        -122.8926475
+    ],
+    "350, Surrey, BC, Canada": [
+        49.1913033,
+        -122.849143
+    ],
+    "1050  1BR, BC, Canada": [
+        49.1507801,
+        -124.5444009
+    ],
+    "800, New Westminster, BC, Canada": [
+        49.2067726,
+        -122.9108818
+    ],
+    "175, Maple Ridge, BC, Canada": [
+        49.2197345,
+        -122.599707
+    ],
+    "West Port Moody, Port Moody, BC, Canada": [
+        49.312717,
+        -122.8261137
+    ],
+    "950, Delta, BC, Canada": [
+        49.0846258,
+        -123.057938
+    ],
+    "Modern 2, Vancouver, BC, Canada": [
+        49.2835732,
+        -122.5558451
+    ],
+    "VGH Oak, Vancouver, BC, Canada": [
+        49.2631071,
+        -123.1246546
+    ],
+    "4326 W.10th Avenue, Vancouver, BC, Canada": [
+        49.2635114,
+        -123.2038391
+    ],
+    "House burnaby, Burnaby, BC, Canada": [
+        49.2802492,
+        -122.965469
     ]
 }
