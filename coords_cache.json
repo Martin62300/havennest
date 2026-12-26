@@ -30859,14 +30859,6 @@
         49.2608724,
         -123.113952
     ],
-    "13685 102 Avenue, Surrey, BC, Canada": [
-        49.18835,
-        -122.8438659
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.2641225,
-        -123.0905153
-    ],
     "85 Avenue, Surrey, BC, Canada": [
         49.1578185,
         -122.7500562
@@ -30951,10 +30943,6 @@
         49.2197345,
         -122.599707
     ],
-    "West Port Moody, Port Moody, BC, Canada": [
-        49.312717,
-        -122.8261137
-    ],
     "950, Delta, BC, Canada": [
         49.0846258,
         -123.057938
@@ -30974,5 +30962,77 @@
     "House burnaby, Burnaby, BC, Canada": [
         49.2802492,
         -122.965469
+    ],
+    "13685 102 Avenue, Surrey, BC, Canada": [
+        49.18835,
+        -122.8438659
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.2641225,
+        -123.0905153
+    ],
+    "Dance, Richmond, BC, Canada": [
+        49.1866867,
+        -123.1367137
+    ],
+    "Parking  Storage, Vancouver, BC, Canada": [
+        49.1972148,
+        -123.1685164
+    ],
+    "Riley Park  Main St, Vancouver, BC, Canada": [
+        49.2489421,
+        -123.1013707
+    ],
+    "Water, Surrey, BC, Canada": [
+        49.147161,
+        -122.7999218
+    ],
+    "Gas, Surrey, Surrey, BC, Canada": [
+        49.1073724,
+        -122.6858032
+    ],
+    "West Port Moody, Port Moody, BC, Canada": [
+        49.312717,
+        -122.8261137
+    ],
+    "47th Avenue  Victoria Dr, Vancouver, BC, Canada": [
+        49.2276269,
+        -123.0623903
+    ],
+    "96 PACIFIC Dr Tsawwassen, BC, Canada": [
+        49.0231709,
+        -123.0991526
+    ],
+    "Royal Avenue, New Westminster, BC, Canada": [
+        49.2016573,
+        -122.918232
+    ],
+    "12 St, New Westminster, New Westminster, BC, Canada": [
+        49.213308,
+        -122.9375299
+    ],
+    "T2, Port Moody, Port Moody, BC, Canada": [
+        49.2809744,
+        -122.831263
+    ],
+    "Moberly Rd, Vancouver, BC, Canada": [
+        49.2668141,
+        -123.1190189
+    ],
+    "1BR, Port Coquitlam, BC, Canada": [
+        49.2621643,
+        -122.780542
+    ],
+    "E 27th Ave  Rupert St, BC, Canada": [
+        49.2465648,
+        -123.0337007
+    ],
+    "1br, Langley, BC, Canada": [
+        49.1039289,
+        -122.657047
+    ],
+    "skytrain, Vancouver, Vancouver, BC, Canada": [
+        49.2667347,
+        -123.078742
     ]
 }
