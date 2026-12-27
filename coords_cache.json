@@ -25327,10 +25327,6 @@
         49.1883292,
         -123.1305141
     ],
-    "4670 Assembly Way, Burnaby, BC, Canada": [
-        49.2281507,
-        -123.0024647
-    ],
     "13308 Central Avenue, Surrey, BC, Canada": [
         49.1896771,
         -122.8405014
@@ -30963,14 +30959,6 @@
         49.2802492,
         -122.965469
     ],
-    "13685 102 Avenue, Surrey, BC, Canada": [
-        49.18835,
-        -122.8438659
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.2641225,
-        -123.0905153
-    ],
     "Dance, Richmond, BC, Canada": [
         49.1866867,
         -123.1367137
@@ -30990,10 +30978,6 @@
     "Gas, Surrey, Surrey, BC, Canada": [
         49.1073724,
         -122.6858032
-    ],
-    "West Port Moody, Port Moody, BC, Canada": [
-        49.312717,
-        -122.8261137
     ],
     "47th Avenue  Victoria Dr, Vancouver, BC, Canada": [
         49.2276269,
@@ -31034,5 +31018,89 @@
     "skytrain, Vancouver, Vancouver, BC, Canada": [
         49.2667347,
         -123.078742
+    ],
+    "13685 102 Avenue, Surrey, BC, Canada": [
+        49.18835,
+        -122.8438659
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.2641225,
+        -123.0905153
+    ],
+    "120 a St  80 Ave, Surrey, BC, Canada": [
+        49.1913033,
+        -122.849143
+    ],
+    "grocery store, Burnaby, BC, Canada": [
+        49.2313912,
+        -123.0058037
+    ],
+    "1728 Irene pl, North Vancouver, BC, Canada": [
+        49.352164,
+        -123.0242659
+    ],
+    "Homer St  Smithe St, Vancouver, BC, Canada": [
+        49.2784099,
+        -123.1181507
+    ],
+    "Windermere St, Vancouver, Vancouver, BC, Canada": [
+        49.2470725,
+        -123.0366353
+    ],
+    "W 57th Ave, Vancouver, Vancouver, BC, Canada": [
+        49.2192639,
+        -123.1331881
+    ],
+    "4670 Assembly Way, Burnaby, BC, Canada": [
+        49.2281507,
+        -123.0024647
+    ],
+    "Clyde Avenue  11th St, West Vancouver, BC, Canada": [
+        49.3286599,
+        -123.1501964
+    ],
+    "stores, Burnaby, BC, Canada": [
+        49.2804091,
+        -123.0035576
+    ],
+    "Camosun St, Vancouver, BC, Canada": [
+        49.2613788,
+        -123.1970295
+    ],
+    "W 38th Ave, Vancouver, Vancouver, BC, Canada": [
+        49.237004,
+        -123.1359849
+    ],
+    "10450 Sorrel Dr, Richmond, BC, Canada": [
+        49.135435,
+        -123.1827179
+    ],
+    "Heat, West Vancouver, BC, Canada": [
+        49.2632073,
+        -123.1059339
+    ],
+    "Hydro, West Vancouver, West Vancouver, BC, Canada": [
+        49.3687267,
+        -123.2379648
+    ],
+    "60 Avenue, Surrey, BC, Canada": [
+        49.111538,
+        -122.7500625
+    ],
+    "131 A St, Surrey, Surrey, BC, Canada": [
+        49.2108405,
+        -122.8382256
+    ],
+    "749  mo, BC, Canada": [
+        59.4316702,
+        10.7275754
+    ],
+    "West Port Moody, Port Moody, BC, Canada": [
+        49.312717,
+        -122.8261137
+    ],
+    "Monteray Avenue  Delbrook Rd, Vancouver, North Vancouver, BC, Canada": [
+        49.3498988,
+        -123.0772167
     ]
 }
