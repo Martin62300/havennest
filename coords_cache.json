@@ -28823,10 +28823,6 @@
         59.4316702,
         10.7275754
     ],
-    "4887 Central Avenue, Delta, BC, Canada": [
-        49.0918962,
-        -123.0805671
-    ],
     "St  58 Avenue, Surrey, BC, Canada": [
         49.1083673,
         -122.8261345
@@ -31019,14 +31015,6 @@
         49.2667347,
         -123.078742
     ],
-    "13685 102 Avenue, Surrey, BC, Canada": [
-        49.18835,
-        -122.8438659
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.2641225,
-        -123.0905153
-    ],
     "120 a St  80 Ave, Surrey, BC, Canada": [
         49.1913033,
         -122.849143
@@ -31102,5 +31090,109 @@
     "Monteray Avenue  Delbrook Rd, Vancouver, North Vancouver, BC, Canada": [
         49.3498988,
         -123.0772167
+    ],
+    "13685 102 Avenue, Surrey, BC, Canada": [
+        49.18835,
+        -122.8438659
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.2641225,
+        -123.0905153
+    ],
+    "Buena Vista Avenue, White Rock, White Rock, BC, Canada": [
+        49.0238142,
+        -122.7819729
+    ],
+    "7332 128B St, Surrey, BC, Canada": [
+        49.1362625,
+        -122.8661371
+    ],
+    "Broadway  Great Northern Way, Vancouver, BC, Canada": [
+        49.2673256,
+        -123.0868063
+    ],
+    "18th Avenue  Laurel St, Vancouver, BC, Canada": [
+        49.2511546,
+        -122.9781709
+    ],
+    "Mckay Avenue, Burnaby, BC, Canada": [
+        49.2257546,
+        -123.0068501
+    ],
+    "Hazel St, Burnaby, Burnaby, BC, Canada": [
+        49.2287975,
+        -122.9974957
+    ],
+    "in, Coquitlam, BC, Canada": [
+        49.2834448,
+        -122.7278375
+    ],
+    "BR, Coquitlam, BC, Canada": [
+        49.218706,
+        -122.8126852
+    ],
+    "shopping. It, Burnaby, Burnaby, BC, Canada": [
+        49.2796632,
+        -122.9679458
+    ],
+    "4887 Central Avenue, Delta, BC, Canada": [
+        49.0918962,
+        -123.0805671
+    ],
+    "upland Dr  Victoria St, Vancouver, BC, Canada": [
+        49.2180754,
+        -123.0663389
+    ],
+    "Kings Avenue, Burnaby, BC, Canada": [
+        49.2189135,
+        -122.9500466
+    ],
+    "3399 Noel Dr, Burnaby, BC, Canada": [
+        49.2540461,
+        -122.9052294
+    ],
+    "St  101A Avenue, Surrey, BC, Canada": [
+        49.1870677,
+        -122.7835675
+    ],
+    "Beautiful 3, BC, Canada": [
+        50.1160562,
+        -119.9826667
+    ],
+    "Allison St, Vancouver, Vancouver, BC, Canada": [
+        49.1506476,
+        -123.1163178
+    ],
+    "fridge, Burnaby, Burnaby, BC, Canada": [
+        49.2513098,
+        -123.001353
+    ],
+    "Seaforth Dr  Rupert St, BC, Canada": [
+        49.2534371,
+        -123.0336826
+    ],
+    "Wired, Vancouver, BC, Canada": [
+        49.2630495,
+        -122.9820686
+    ],
+    "Top, Vancouver, Vancouver, BC, Canada": [
+        49.2500964,
+        -123.1954425
+    ],
+    "Douglas Rd, Burnaby, Burnaby, BC, Canada": [
+        49.2723089,
+        -123.0167022
+    ],
+    "22 St, New Westminster, New Westminster, BC, Canada": [
+        49.2008872,
+        -122.9518292
+    ],
+    "Begbie St, New Westminster, BC, Canada": [
+        49.2020574,
+        -122.9106754
+    ],
+    "Front St, New Westminster, New Westminster, BC, Canada": [
+        49.2086029,
+        -122.8983137
     ]
 }
