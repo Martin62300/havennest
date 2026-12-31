@@ -31091,14 +31091,6 @@
         49.3498988,
         -123.0772167
     ],
-    "13685 102 Avenue, Surrey, BC, Canada": [
-        49.18835,
-        -122.8438659
-    ],
-    "612 7th Avenue, Vancouver, BC, Canada": [
-        49.2641225,
-        -123.0905153
-    ],
     "Buena Vista Avenue, White Rock, White Rock, BC, Canada": [
         49.0238142,
         -122.7819729
@@ -31194,5 +31186,81 @@
     "Front St, New Westminster, New Westminster, BC, Canada": [
         49.2086029,
         -122.8983137
+    ],
+    "13685 102 Avenue, Surrey, BC, Canada": [
+        49.18835,
+        -122.8438659
+    ],
+    "612 7th Avenue, Vancouver, BC, Canada": [
+        49.2641225,
+        -123.0905153
+    ],
+    "north, Vancouver, North Vancouver, North Vancouver, BC, Canada": [
+        49.4212265,
+        -122.9956043
+    ],
+    "Harbour, Vancouver, BC, Canada": [
+        49.2846668,
+        -123.1119122
+    ],
+    "on Broadway, Vancouver, Vancouver, BC, Canada": [
+        49.2631899,
+        -123.122457
+    ],
+    "Level One, BC, Canada": [
+        49.1936173,
+        -123.1798482
+    ],
+    "Surrey delta  surrey, Surrey, BC, Canada": [
+        49.1069688,
+        -122.8905167
+    ],
+    "Hwy 1  13 Ave, New Westminster, BC, Canada": [
+        49.2067726,
+        -122.9108818
+    ],
+    "Arcola St, Burnaby, BC, Canada": [
+        49.2193197,
+        -122.9626886
+    ],
+    "Griffiths St, Burnaby, Burnaby, BC, Canada": [
+        49.2078364,
+        -122.9543098
+    ],
+    "St  86A Avenue, Surrey, BC, Canada": [
+        49.1600263,
+        -122.8220825
+    ],
+    "600, Surrey, BC, Canada": [
+        49.1913033,
+        -122.849143
+    ],
+    "mountains, Squamish, BC, Canada": [
+        51.0579786,
+        -123.0202214
+    ],
+    "10581 140 St, Surrey, BC, Canada": [
+        49.1949281,
+        -122.8343675
+    ],
+    "4895 McKee Pl, Burnaby, BC, Canada": [
+        49.2111835,
+        -122.9945299
+    ],
+    "1209 Cecile Dr, Port Moody, Port Moody, BC, Canada": [
+        49.2791487,
+        -122.8758965
+    ],
+    "166 B St, Surrey, BC, Canada": [
+        49.1585615,
+        -122.7628096
+    ],
+    "air conditioning, Vancouver, Vancouver, BC, Canada": [
+        49.2686764,
+        -123.0146099
+    ],
+    "Locker, Vancouver, BC, Canada": [
+        49.284312,
+        -123.1240891
     ]
 }
